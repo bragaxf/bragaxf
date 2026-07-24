@@ -1,23 +1,50 @@
-# Hi, I'm BRAGA! 👋
+# Hi there, I'm BRAGA 👋
 
-I'm a **Computer Engineering** student specializing in **Networks and Systems Development**. My unique edge lies in the intersection of **Core Infrastructure** and **Modern Web Development**—I love building applications while deeply understanding the routing, switching, and security layers that power them.
-
-### 🚀 What I'm up to:
-- 🌐 **Web & Systems:** Developing full-stack applications with a focus on secure architecture and efficient routing.
-- 🛠️ **The C Family:** Building high-performance tools using **C#, C++, and C**.
-- 🛡️ **Infrastructure:** Configuring **Cisco switches**, managing network routes, and implementing security best practices.
-- 🎧 **DJ Tools:** Creating specialized automation for the DJ community (check out my **DJ Music Renamer**!).
-
-### 🛠️ Tech Stack:
-- **Programming Languages:** C#, C++, C, JavaScript/TypeScript (Web).
-- **Networking & Security:** Cisco IOS (Routing & Switching), Network Security, Firewalls.
-- **Web Development:** Backend Routes, API Design, Frontend integration.
-- **Tools:** Git, GitHub, Linux, Cisco Packet Tracer, GNS3.
-
-### 🎯 Fields of Interest:
-- **DevSecOps:** Integrating security and infrastructure into the development lifecycle.
-- **Network Automation:** Using code to manage and scale network environments.
-- **Web Performance:** Optimizing how data travels from the server to the end-user.
+🎓 **Software Engineer** | **B.Sc. Graduate & M.Sc. Student in Software Engineering** at *Instituto Superior de Engenharia de Coimbra (ISEC)*  
+🎛️ **Audio Engineer & Electronic Music Producer**
 
 ---
-*"I don't just write code; I understand the path every packet takes to get there."*
+
+### 🚀 About Me
+
+- 🎓 Recently completed my **Bachelor's Degree in Computer Engineering** at **ISEC** with an internship defense grade of **18/20**.
+- 📚 Pursuing a **Master's Degree in Software Engineering** at **ISEC**.
+- 💻 Experienced in **Full-Stack Development**, **Clean Architecture**, and **DevOps / Systems Administration**.
+- 🎵 Electronic music producer and DJ since 2020, leveraging creativity, discipline, and audio engineering expertise in tech projects.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+**Languages & Frameworks:**  
+`C#` `.NET Core` `TypeScript` `React.js` `C` `C++` `Python` `SQL` `HTML5/CSS3`
+
+**Backend, Architecture & Testing:**  
+`RESTful APIs` `Clean Architecture` `SOLID & DRY` `Hangfire` `xUnit` `Moq` `Testcontainers`
+
+**Frontend & UI Tools:**  
+`React` `TypeScript` `Mapbox GL` `SWR` `Zod` `URL-driven State`
+
+**Databases, Infrastructure & DevOps:**  
+`PostgreSQL` `Docker` `Kubernetes` `Git` `Linux Administration` `Active Directory` `Keycloak / JWT`
+
+**Tools & Workflow:**  
+`Jira (Agile/Scrum)` `Ableton Live` `VS Code` `Visual Studio`
+
+---
+
+### 💼 Featured Internship Experience
+
+**Software Engineer Intern** @ **ENEIDA.IO** *(Feb 2026 – Jul 2026)*
+- **Project:** Full-stack **Load Management module** for **DeepGrid®**, an energy grid monitoring platform for identifying and managing transformer overload events across distribution networks.
+- **Backend (.NET/C#):** Engineered event detection & registration logic, scheduled background aggregation jobs with Hangfire, and built Clean Architecture RESTful APIs. Developed testing suites using xUnit, Moq, and Testcontainers with real PostgreSQL instances.
+- **Frontend (React/TypeScript):** Developed an interactive dashboard with KPI rankings, dynamic Mapbox clustering, detailed event panels, and paginated data tables with CSV export. Integrated SWR caching and Zod schema validation.
+- **Tools & Practices:** Worked in an Agile/Scrum team using Git, Docker, Kubernetes, Jira, and Keycloak/JWT authentication.
+
+---
+
+### 📫 Connect with Me
+
+- **LinkedIn:** [Rodrigo Braga](https://www.linkedin.com/in/rodrigo-braga-0929052a5/)
+- **Email:** rodrigobraga.rbb@gmail.com
+- **Location:** Coimbra, Portugal
