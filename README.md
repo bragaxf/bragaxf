@@ -46,5 +46,4 @@
 ### 📫 Connect with Me
 
 - **LinkedIn:** [Rodrigo Braga](https://www.linkedin.com/in/rodrigo-braga-0929052a5/)
-- **Email:** rodrigobraga.rbb@gmail.com
 - **Location:** Coimbra, Portugal
